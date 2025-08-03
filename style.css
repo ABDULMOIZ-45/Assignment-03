@@ -1,0 +1,143 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #0d1b2a, #1b263b, #415a77, #778da9);
+  background-size: 300% 300%;
+  animation: shimmerBG 10s ease infinite;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 60px;
+  color: #e0e1dd;
+}
+
+.container-card {
+  background: linear-gradient(to bottom, #1b263b, #0d1b2a);
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+  border: 1px solid #415a77;
+}
+
+.logo {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+  color: #e0e1dd;
+}
+
+.subtitle {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #778da9;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+input {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  outline: none;
+  font-size: 14px;
+  background: linear-gradient(#1b263b, #1b263b) padding-box,
+              linear-gradient(to right, #415a77, #778da9) border-box;
+  color: #e0e1dd;
+  width: 230px;
+}
+
+input::placeholder {
+  color: #778da9;
+}
+
+button {
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #415a77, #778da9);
+  color: #e0e1dd;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #778da9, #415a77);
+}
+
+#cardContainer {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: linear-gradient(to bottom, #1b263b, #0d1b2a);
+  border: 1px solid #415a77;
+  border-radius: 15px;
+  padding: 20px;
+  color: #e0e1dd;
+  width: 300px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  transition: 0.4s ease;
+  text-align: center;
+}
+
+.card img {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid #778da9;
+}
+
+.card h2 {
+  margin: 10px 0 15px;
+}
+
+.card p {
+  margin: 5px 0;
+}
+
+.github-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #415a77, #778da9);
+  color: #e0e1dd;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.github-btn:hover {
+  background: linear-gradient(135deg, #778da9, #415a77);
+}
+
+@keyframes shimmerBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
